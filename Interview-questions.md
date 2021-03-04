@@ -2,7 +2,7 @@
 
 2. Tell Me About a Challenge or Conflict You’ve Faced at Work, and How You Dealt With It.
 
-3. Talk about yourself
+3. Tell me about yourself
 
 4. Tell me about your projects what you learned
 
