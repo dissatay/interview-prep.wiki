@@ -1,4 +1,4 @@
-1. Whats the hardest problem you ever solved
+1. Tell me about some of the most difficult problems you worked on and how you solved them
 
 2. Tell Me About a Challenge or Conflict You’ve Faced at Work, and How You Dealt With It.
 
