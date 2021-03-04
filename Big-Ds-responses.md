@@ -1,0 +1,29 @@
+1. Tell me about some of the most difficult problems you worked on and how you solved them. 
+- why they ask: to see if you have perseverance to work through difficult problems
+- building x86 emulator? (lack of knowledge)
+- building web application?
+- PAs? 
+- 140L Boolean algebra.
+- routing problem. Explain in simple terms! 1. Talk ab the problem itself 2. Talk challenges both: technical and personal. 3. How you approached it. mention Tradeoffs and engineering decisions
+
+2. Tell Me About a Challenge or Conflict You’ve Faced at Work, and How You Dealt With It.
+- Deffensive 
+
+3. Talk about yourself - Why do they ask: see if you are socially adept. Throw some jokes.
+- I come from Kazakhstan. Since 14 Ive lived by myself in foreign countries looking for better education.
+- tell ab work exp
+- end with what you are looking for/goals
+- Mention age, education, what you studies. then blah-blah.
+
+4. Tell me about your projects what you learned
+- Web application tool to help students learn Theory of Computation in practical way. Lead a group of 5 students
+- Learned that management is not as easy as it seemed at first. Before thought engineering and coding part is the work that really matters. But keeping people motivated to do work and to do it well is challenging especially when they are not getting paid. I am still learning to manage my own time and resources and now managing other peoples time and resources is a lot of responsibility. Edit: Tell a story
+- outcome of the project: workable tool 
+- finding direction. Putting in lead position when I wasn't ready.
+- sense of responsibility
+                             
+5. What is your greatest weakness
+- I neglect rest and self care when I have a lot on my to do list. This takes a toll on my productivity. I forget how sleep, regular meals or fresh air these seemingly simple things make a real difference when it comes to getting things done. I learn to rest.
+- turn into positive thing.
+- when how did you learn (some personal touching exp?). Talk how it started - badly and it reiterates but it gets better every time. 
+- prioritize
