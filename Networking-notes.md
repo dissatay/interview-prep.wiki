@@ -36,5 +36,5 @@ Useful to know (relevance decreases):
 Start off as network operator. Gradually gonna get more trust and hence responsibility. Will be allowed to contribute to design decisions. Eventually level up to net admin - someone who designs nets. Usually op devs with PhDs and/or life time of experience under the belt. Moral of the story - gotta learn fast.
 
 ## Notes:
-- Want to experiment with different network layouts, standards, technologies. 
+- gotta experiment with different network layouts, standards, technologies. 
 - sphere is notorious for bro culture. Dont expect friendly treatment. 
