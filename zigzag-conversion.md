@@ -6,7 +6,7 @@
 * Space complexity: O(M) where M - length of string
 
 ## Notes  
-
+<img src="https://github.com/dissatay/interview-prep/blob/main/pics/Screenshot%20from%202021-03-07%2004-37-13.png" alt="drawing" width="500"/>
 
 
 ## Solution C++
