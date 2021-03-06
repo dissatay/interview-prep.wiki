@@ -12,7 +12,7 @@ Positions to look for: NetOps, DevOps, infrastructure team/architect.
 2. enterprise networks. For humongous data centers cloud is not a feasible option
 3. small businesses. If you have 4 people on team and cloud is expensive you gonna rack and stack your own thing
 
-### ones with biggest dicks
+### the ones with biggest dicks
 3 levels
 1. Traditional Cisco, ATnT. Own and run massive nets
 2. Cool kids. Google, MS, Facebook, Azure. Said fuck you to the above and built/replicated their own private networks. Reinventing inet
