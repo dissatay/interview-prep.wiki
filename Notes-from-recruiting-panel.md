@@ -1,11 +1,11 @@
-#Do your homework on company
+# Do your homework on company
 - understand products, roles/responsibilities, news, competitors, values
 - focus on **couple** of attributes and highlight them: critical thinking, problem solving, communication
 - tell stories when you were truly able to work with someone. What were the contributions, how id it turn out
 - show growth mindset (whatever that supposed to mean) and that you take feedback well AND take **action** in response proactive
 - sometimes companies recruit people who hate (show criticism towards) their products. Be careful 
 
-#Resume tips
+# Resume tips
 - aligned with positions, companies core values. Catered to role
     - Literally pull up the job description
     - Look at the language, keywords. Include keywords but sparingly. Makes it easier for exhausted recruiter to make a connection between 
@@ -16,12 +16,12 @@
 - Give to friendos to review
     - check out Google resume review coach program
 
-#Interview
+# Interview
 - practice hypothetical questions on how to solve a problem
 - answer the damn question. Be concise. Interviewers are tired and you want to be concise and to the point for them to listen. 
 - tell stories: situation -> action -> result
 
-#LinkedIn
+# LinkedIn
 - Find the right recruiter. For specific position you are applying for. Reach out as "Hey, I noticed you are recruiting for this job and I was fucking born for it (interested in it)":
     - in pandemic communication needs to be direct. Conversation is **intentional**. 
     - ask if they care about cover letters. FB Uber dont care
