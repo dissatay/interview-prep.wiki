@@ -7,9 +7,16 @@
 - routing problem. Explain in simple terms! 1. Talk ab the problem itself 2. Talk challenges both: technical and personal. 3. How you approached it. mention Tradeoffs and engineering decisions
 
 2. Tell Me About a Challenge or Conflict You’ve Faced at Work, and How You Dealt With It.
-- Deffensive 
+- Defensive 
 
 3. Talk about yourself - Why do they ask: see if you are socially adept. Throw some jokes.
+- talk about the story of getting into CS. Needs to connect why you did. Talk about transitions from bullet points. Connect items from resume. Can talk about details.
+- how different extracurriculars to talk about the range of things you did in CS.
+- make it a life story. 
+- Push the importance of what you did even if it was miniscule
+- chunk up what you did: resesarch, mention tools you used. Use numbers throw in stats. 
+- Most important is to keep their attention.
+- Talk about lead (FlapJS). UI research, how you dabbled in many areas they like that 
 - I come from Kazakhstan. Since 14 Ive lived by myself in foreign countries looking for better education.
 - tell ab work exp
 - end with what you are looking for/goals
@@ -27,3 +34,7 @@
 - turn into positive thing.
 - when how did you learn (some personal touching exp?). Talk how it started - badly and it reiterates but it gets better every time. 
 - prioritize
+
+
+
+
