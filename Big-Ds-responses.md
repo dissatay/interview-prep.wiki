@@ -6,8 +6,10 @@
 - 140L Boolean algebra.
 - routing problem. Explain in simple terms! 1. Talk ab the problem itself 2. Talk challenges both: technical and personal. 3. How you approached it. mention Tradeoffs and engineering decisions
 
+
 2. Tell Me About a Challenge or Conflict You’ve Faced at Work, and How You Dealt With It.
-- Defensive 
+- bring up how ppl get deffesnive ab work. How you can mediate through some common goal (user-focused).
+- if you had a shitty project talk about no mentorship. Slip independent learning
 
 3. Talk about yourself - Why do they ask: see if you are socially adept. Throw some jokes.
 - talk about the story of getting into CS. Needs to connect why you did. Talk about transitions from bullet points. Connect items from resume. Can talk about details.
@@ -46,9 +48,16 @@
 - i dont enjoy the ride enough. Can be super result oriented focused on getting things done and forgetting the pleasure of finding  things out
 - no chill. Talk why its important for productivity
 - focus on **5 attributes** time management independent learner, growth mindset, grit, user centered. 
+- defending ur views without being defensive
+- focusing on details instead of MVP 
+- how you set a hierarchy of priority. talk about assignment of priority and time. 
 
 8. strengths
-- not intimidated by complex unknown things. I have dealt enough with those. Used to unknown uncertainty
+- not intimidated by complex unknown things. I have dealt enough with those. Used to unknown uncertainty. Independent learning
+- Dont talk about all nighters. 
+- talk about exp of people on team lacking initiative talk ab your solutions.
 - Im not scared of being the idiot in the room. Ask people for advice and help talk about SDSC
 - work with diff ppl. optimistic. Change communication style
-- talk about independent learning. Curiosity. I like new things. Took a first CS class.
+- talk about independent learning. Curiosity. I like new things. Took a first CS class.\
+- I took initiative
+- documenting actions, recallibrating
