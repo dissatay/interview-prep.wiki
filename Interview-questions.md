@@ -16,8 +16,10 @@
 8. What do you want to talk about
 
 
-Problems
+## coding Problems
 - substrings and data strucutures: tree, hashmaps. Runtimes
 - will ask random data structures
 - start with brute force. Know your optimization
 - hypothetical question how would you design. 
+
+## 
