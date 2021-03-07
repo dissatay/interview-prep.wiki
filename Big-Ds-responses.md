@@ -35,6 +35,20 @@
 - when how did you learn (some personal touching exp?). Talk how it started - badly and it reiterates but it gets better every time. 
 - prioritize
 
+6. 
 
+7. weaknesses
+- talk about how you overload yourself. clever flex. Like hearing grit.
+-talk how ur hard worker. Staying up all night to get finish
+-practice and look at grammar. 
+- let things bother me before I say something
+- lack confidence.
+- i dont enjoy the ride enough. Can be super result oriented focused on getting things done and forgetting the pleasure of finding  things out
+- no chill. Talk why its important for productivity
+- focus on **5 attributes** time management independent learner, growth mindset, grit, user centered. 
 
-
+8. strengths
+- not intimidated by complex unknown things. I have dealt enough with those. Used to unknown uncertainty
+- Im not scared of being the idiot in the room. Ask people for advice and help talk about SDSC
+- work with diff ppl. optimistic. Change communication style
+- talk about independent learning. Curiosity. I like new things. Took a first CS class.
