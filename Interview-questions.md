@@ -38,6 +38,11 @@ What questions do you ask your interviewer
 - How did company 
 - how does team . Is there is more stress on independent learning. Or mob programming, or pairs.
 - based on what we talked. Can you point out weaknesses what I could improve. And say oh you are right. Growth mindset
+- 
+
+Resume reviewed:
+Relevant coursework needs to go somewhere
+employment history to exp and include projects under it too
 
 
 ## MAKE CHEATSHEET
