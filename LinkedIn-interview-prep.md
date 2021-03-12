@@ -21,10 +21,10 @@ serialize and deserialize a tree
 Compare two binary trees
 Replace a given string in the Original string with another given string.
 
-[] arrays and strings
-[] Linked lists
-[] Graphs trees
-[] Search/sort 
+[] arrays and strings  
+[] Linked lists  
+[] Graphs trees  
+[] Search/sort  
 
 
 
