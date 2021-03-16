@@ -6,7 +6,40 @@ Sunnyvale or SF or NYC?
 inclusion conference?
 
 What interests me ab LinkedIn?
+By simplifying the development, deployment, and management of applications across disparate types of infrastructure, Microsoft creates a seamless experience for its customers. 
+
+Investment in AI
+
+Serverless computing is also a growing interest for cloud customers. Serverless is a new type of computing model that removes the need for developers or system admins to manage the infrastructure resources offered by cloud providers.
+Microsoft growth strategy is focused on cloud infrastructure. 
+
+Microsoft has been mentioning its “digital transformation” at recent industry conferences and earnings calls. The term describes the transition that organizations undergo when moving from legacy systems and methods to modern technologies and solutions.
+
+While Microsoft continues to build and improve its Office products, which includes software like Word, Excel, Outlook, and PowerPoint, it has also released several new products and services to help boost revenue for the Productivity & Business Processes (P&BP) line. (This segment also includes products and services like Office 365, Dynamic 365, Skype, and LinkedIn, among others.)
+ The nature of software and Microsoft’s strength as a cloud provider allow for better margins compared to other areas of the business.
+
+acquisitions have played a significant role in Microsoft’s overall strategy. Certain acquisitions, such as LinkedIn in 2016, remain independent, while others, like calendar integration tool Genee, become integrated into Microsoft’s own products and services.
+
+At forefront of distributed computing
+Vision: Create economic opportunity for every member of the global workforce.
+Mission: The mission of LinkedIn is simple: connect the world’s professionals to make them more productive and successful.
 About them + how your exp weaves to teams needs
+
+In the midst of a changing jobs market, professionals are turning to LinkedIn Learning to learn new skills and adapt to a new way of working. In March, they watched more than 4 million hours of content, a nearly 50 percent increase month-over-month.
+
+MS strategies: AI, cloud and subscription services have become unifying themes across products. Microsoft is expanding in new areas — like gaming and personal computing — that leverage the company’s own cloud infrastructure. 
+
+Microsoft’s Intelligence Cloud segment includes cloud platform Azure, the Visual Studio developer platform, and Windows Server, a version of Microsoft’s proprietary operating system optimized for running in the cloud
+
+Microsoft’s AI initiatives are now split between two executives, Scott Guthrie, EVP of Cloud & AI, and Harry Shum, EVP of AI & Research.
+
+Not only is Azure offered as a standalone service, but it also provides the foundation for Microsoft’s software
+Among its investment vehicles, Microsoft has backed companies ranging from container management platform Mesosphere, to private cloud infrastructure service CloudSimple, to container developer tool CodeFresh.
+However, Microsoft biggest investments in the cloud have been made internally — the most obvious being the company’s investment in data center locations around the world. Azure data centers are currently available in 44 regions globally, with plans for 10 more in the coming months and years, much more than cloud services competitors AWS and Google Cloud Platform (GCP).
+Microsoft claims to have spent over $15B on data center infrastructure since opening its first location in 1989
+
+One of Azure’s original offerings is its hybrid-cloud service, which acts as a primary growth driver and also gives the company one of its greatest competitive advantages.
+
 
 internship search. Any time constraints?
 
@@ -26,6 +59,11 @@ Availability for interview.
 
 ## Qs to ask  
 what work does my position involve? specific to Network technologies?
- 
 Is it fully remote?  
+
+How much will I work with Cloud services, Azure
+How AI is integrated into development process? Security? Network maintaining. 
+How much do linkedIn data centers products rely on serverless? 
+Have security incidents increased as people work from home?
+
 
