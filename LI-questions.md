@@ -53,8 +53,8 @@ C, C++
 
 what are 3 things i am looking for in internship
 1. Professional development. I aim to learn how large computing systems work, especially how they are networked and operated. I value related training and certification that companies provide to interns. 
-2. Work with a diverse team.
-3.  Prof training and certification
+2. Work with a diverse team. Apart from networks I am curious about security, product design and business strategies. I value opportunity to learn from people of different professional backgrounds.
+3. Meaningful contribution. I strive for my work to be helpful to a community, no matter how small it is.
 
 whats is the last time you had to adjust course to more effectively reach a goal. What was the goal? How you adjust? What is the outcome? (6 sentences)
 Challenge: FlapJS team management, hard to keep students highly motivated on Opensource project that is not paid for and remote. Goal: Get people interested in the work so we write clean code and make progress on improving the product. Readjust: 
