@@ -51,12 +51,15 @@ One of Azure’s original offerings is its hybrid-cloud service, which acts as a
 ## Prog langs   
 C, C++
 
-what are 3 things i am looking for in internship
+## what are 3 things i am looking for in internship
 1. Professional development. I aim to learn how large computing systems work, especially how they are networked and operated. I value related training and certification that companies provide to interns. 
 2. Work with a diverse team. Apart from networks I am curious about security, product design and business strategies. I value opportunity to learn from people of different professional backgrounds.
 3. Meaningful contribution. I strive for my work to be helpful to a community, no matter how small it is.
 
-whats is the last time you had to adjust course to more effectively reach a goal. What was the goal? How you adjust? What is the outcome? (6 sentences)
+## whats is the last time you had to adjust course to more effectively reach a goal. What was the goal? How you adjust? What is the outcome? (6 sentences)
+
+Since the lock down we were behind on meeting project milestones. It is a challenge to motivate people to do time consuming and hard work for free and with the knockdown productivity of the team dropped noticeably. My goal was to inspire people to contribute to the project. I considered what value this project could bring to the members and realized that students join the team to learn about web development. When planning next milestone and assigning to tasks to people I first talked to each member to find out what they are genuinely interested in learning about. Some were curious about user interface design, theoretical aspect of algorithm design etc. I rephrased the milestone tasks to relate them to peoples interests and gave more freedom on implementation details. Outcome: we got closer to meeting the milestones and more importantly people took initiative to implement new features that were not initially planned. We even launched an ambitious human-behaviour study to investigate how intuitive our user interface is. 
+
 Challenge: FlapJS team management, hard to keep students highly motivated on Opensource project that is not paid for and remote. Goal: Get people interested in the work so we write clean code and make progress on improving the product. Readjust: 
 Outcome: new feature, launched ui study.  
 
