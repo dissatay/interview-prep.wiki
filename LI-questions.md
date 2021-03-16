@@ -26,4 +26,6 @@ Availability for interview.
 
 ## Qs to ask  
 what work does my position involve? specific to Network technologies?
+ 
+Is it fully remote?  
 
