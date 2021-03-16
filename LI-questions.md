@@ -1,11 +1,17 @@
 ## survey
-when graduating?
+when graduating? 2021 Dec
 
 Sunnyvale or SF or NYC?
+Sunnyvale
 
 inclusion conference?
 
-What interests me ab LinkedIn?
+### What interests me ab LinkedIn?
+1. I respect and share company's vision: to create economic opportunity for every member of the global workforce. Having faced challenges as ethnic and gender minority I am committed to promote equal opportunity for everyone.  
+2. LinkedIn is an exciting and innovative company to work in. Expanding userbase is powerful cloud infrastructure 
+Accommodating for LinkedIn's expanding userbase is an exciting engineering problem to me. Coupled with Microsoft's powerful cloud infrastructure the company represents the forefront of Network innovations - a dream place for an aspiring Networking engineer like me. 
+
+
 By simplifying the development, deployment, and management of applications across disparate types of infrastructure, Microsoft creates a seamless experience for its customers. 
 
 Investment in AI
@@ -65,5 +71,6 @@ How much will I work with Cloud services, Azure
 How AI is integrated into development process? Security? Network maintaining. 
 How much do linkedIn data centers products rely on serverless? 
 Have security incidents increased as people work from home?
+Do you see LinkedIn and GitHub be integrated into Microsoft's products and services.
 
 
