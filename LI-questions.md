@@ -8,7 +8,7 @@ inclusion conference?
 
 ### What interests me ab LinkedIn?
 1. I respect and share company's vision: to create economic opportunity for every member of the global workforce. Having faced challenges as ethnic and gender minority I am committed to promote equal opportunity for everyone.  
-2. Accommodating for LinkedIn's expanding userbase is an exciting engineering problem. Coupled with Microsoft's powerful cloud infrastructure the company represents the forefront of Network innovations - a dream place be in for an aspiring Networking Specialist like me. 
+2. Accommodating for LinkedIn's expanding userbase is an exciting engineering problem. Coupled with Microsoft's powerful cloud infrastructure the company represents the forefront of Network innovations - a dream place to be in for an aspiring Networking Specialist like me. 
 
 
 By simplifying the development, deployment, and management of applications across disparate types of infrastructure, Microsoft creates a seamless experience for its customers. 
