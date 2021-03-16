@@ -8,8 +8,7 @@ inclusion conference?
 
 ### What interests me ab LinkedIn?
 1. I respect and share company's vision: to create economic opportunity for every member of the global workforce. Having faced challenges as ethnic and gender minority I am committed to promote equal opportunity for everyone.  
-2. LinkedIn is an exciting and innovative company to work in. Expanding userbase is powerful cloud infrastructure 
-Accommodating for LinkedIn's expanding userbase is an exciting engineering problem to me. Coupled with Microsoft's powerful cloud infrastructure the company represents the forefront of Network innovations - a dream place for an aspiring Networking engineer like me. 
+2. Accommodating for LinkedIn's expanding userbase is an exciting engineering problem. Coupled with Microsoft's powerful cloud infrastructure the company represents the forefront of Network innovations - a dream place be in for an aspiring Networking Specialist like me. 
 
 
 By simplifying the development, deployment, and management of applications across disparate types of infrastructure, Microsoft creates a seamless experience for its customers. 
@@ -47,14 +46,15 @@ Microsoft claims to have spent over $15B on data center infrastructure since ope
 One of Azure’s original offerings is its hybrid-cloud service, which acts as a primary growth driver and also gives the company one of its greatest competitive advantages.
 
 
-internship search. Any time constraints?
+## internship search. Any time constraints?
 
-Prog langs. C, C++
+## Prog langs   
+C, C++
 
 what are 3 things i am looking for in internship
-1. learning about networks how they are configured, run. How data centers are managed
-2. working with ppl of diff roles
-3. Prof training and certification
+1. Professional development. I aim to learn how large computing systems work, especially how they are networked and operated. I value related training and certification that companies provide to interns. 
+2. Work with a diverse team.
+3.  Prof training and certification
 
 whats is the last time you had to adjust course to more effectively reach a goal. What was the goal? How you adjust? What is the outcome? (6 sentences)
 Challenge: FlapJS team management, hard to keep students highly motivated on Opensource project that is not paid for and remote. Goal: Get people interested in the work so we write clean code and make progress on improving the product. Readjust: 
