@@ -67,13 +67,21 @@ Outcome: new feature, launched ui study.
 Availability for interview.
 
 ## Qs to ask  
-what work does my position involve? specific to Network technologies?
-Is it fully remote?  
 
-How much will I work with Cloud services, Azure
-How AI is integrated into development process? Security? Network maintaining. 
-How much do linkedIn data centers products rely on serverless? 
-Have security incidents increased as people work from home?
-Do you see LinkedIn and GitHub be integrated into Microsoft's products and services.
+Is it fully remote?  
+1. what responsibilities does the position involve? Any specific needs to the teams. Operating and configuring networks? Security? Monitoring health of the system?
+    
+2. With pandemic more people than ever turning to LinkedIn to find opportunities. Has there been any significant changes in the development operation practices and technology to accommodate for larger user base?    
+
+3. What are the career projection for people joining the site reliability, dev ops positions? How long do people spend as entry level engineer and what are the next steps in the career?  
+   What are the qualities requried to succeed in LinkedIn at the positions.   
+
+4. What languages are people working in?  
+   What tools and tech do people work with Cloud services: Azure? I assume LinkedIn data centers are a part of larger Microsoft infrastructure  
+   do interns get training and certification related to cloud services and networks operations?    
+   How AI is integrated into development process? Security? Network maintaining.   
+   How much do LinkedIn data centers products rely on server less? (How much )  
+   Have security incidents increased as people work from home?  
+Do you see LinkedIn and GitHub be integrated into Microsoft's products and services?  
 
 
