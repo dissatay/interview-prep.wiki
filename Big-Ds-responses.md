@@ -18,9 +18,11 @@
 I was born and raised in Almaty, Kazakhstan. Ive been hooked on Computer Science since 14 went to study to the UK and now to California to pursue the subject I love. Now I am a senior at UCSD and soon will get my hard earned Bachelor in Computer Science
 
 ### As for my work experience
-1. During my first I was curious to see what work gets done in super computer center on campus. I got a position as a research assistant for  workflow automation team. The team needed to run computationally intensive tasks. I was in charge of automating the process of configuring these jobs to be run on a super computer - a time-sharing system. 
+1. During my first I was curious to see what work gets done in super computer center on campus. I got a position as a research assistant for  workflow automation team. 
 
-Learned how VMs, Docker containers and Kubernetes. Used Python extensively Learned how to present work to supervisors
+What I did: My job there was to automate the process of configuring these jobs to be run on a super computer - a time-sharing system. To save time for researchers.
+
+Learned:  how VMs, Docker containers and Kubernetes. Used Python extensively Learned how to present work to supervisors
 
 2. I then worked as a Teaching assistant for some of my favorite CS classes to help fellow students to succeed. I felt like a lot of freshmen especially girls were dropping out from the major due to lack of confidence. It was a rewarding experience to teach and to give encouragement to fellow students.  Prepared discussion sessions for the course, held OH for students. Learned from my professor how to explain abstract complex concepts in simple terms and in a systematic way.
 
