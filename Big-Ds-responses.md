@@ -15,18 +15,16 @@
 - talk about the story of getting into CS. Needs to connect why you did. Talk about transitions from bullet points. Connect items from resume. Can talk about details.
 
 ### life story
-I am a senior at UCSD soon will have a Bachelor in comp sci. I was born and raised in Almaty, Kazakhstan and my search for better education took me to UK and now to California. I developed an interest in Computer Science when I was 14 after trying my first cs class in the UK boarding school.
+I was born and raised in Almaty, Kazakhstan. Ive been hooked on Computer Science since 14 went to study to the UK and now to California to pursue the subject I love.
 
-After reading about silicon valley visionaries I dreamed of going to US, California. Fortunately UCSD accepted me and now I am studying the subject I love and had a chance to work with extraordinary people. 
-
-### projects  
+### As for my work experience
 During my first I was curious to see what work gets done in super computer center on campus. I got a position as a research assistant for  workflow automation team. Team was designing ML models to classify images. Training these models is a computationally and storage intensive tasks. I was in charge of automating the process of configuring these jobs to be run on a super computer - a time-sharing system. Learned arch of large time-sharing system. Used PYTHON extensively and was introduced to usage of VMs, Docker containers and Kubernetes. Learned how to present work to supervisors
 
 I then worked as a Teaching assistant for some of my favorite CS classes at UCSD. With the instructional team we taught Data structures and Discrete mathematics courses. I felt like a lot of freshmen especially girls were dropping out from the major due to lack of confidence. It was a rewarding experience to teach and to give encouragement to fellow students. Prepared discussion sessions for the course, held OH for students. Learned from my professor how to explain abstract complex concepts in simple terms and in a systematic way.
 
 Over past year I've been leading an open source project. With a team of 6 we created a tool to help students analyze formal languages. Its been popular among students in UCSD 50 each quarter. Taught ourselves web dev. No assigned faculty to guide us on tech aspects. Got comfortable with troubleshooting and working with unfamiliar technologies. A lot can go wrong: apart from code and logic there is packaging/linked dependencies, deployment, hosting. Mult levels of testing. 
 
-### values
+### What am I looking for right now
 What I want to learn: Ive always been interested in infrastructure of where and how the code is physically run. Developed interest in computer networks a crucial component of any large system. 
 Where I want to work: 
 - I value transparency and directness in communication. 
