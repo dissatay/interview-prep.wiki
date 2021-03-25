@@ -37,6 +37,7 @@ Step 3: **Bring it all together**
 - what is the goal of the sytem
 - who are the users. what need for. How they will use it. How many
 - inputs outputs
+- transaction frequency (how many posts per sec ) 
 ### 2
 establish scope. Define features you will talk about. Org by importance to service. Make sure interviewer agrees.  
 - authentications? analytics? integrating with existing system?  
